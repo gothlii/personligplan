@@ -129,7 +129,7 @@
       max-width: 1120px;
       margin-bottom: 18px;
       font-family: "Svenska Spel Arena Pro", "Svenska Spel Arena", Impact, Arial Black, sans-serif;
-      font-size: clamp(40px, 5.2vw, 78px);
+      font-size: clamp(32px, 4vw, 56px);
       line-height: .98;
       letter-spacing: 0;
       text-transform: uppercase;
@@ -501,7 +501,7 @@
     }
     .summary-section { min-height: 100svh; padding-top: 100px; padding-bottom: 70px; }
     .summary-section .wrap { max-width: 1120px; }
-    .summary-section h1 { max-width: 1040px; font-size: 72px; line-height: 1.04; }
+    .summary-section h1 { max-width: 1040px; font-size: 52px; line-height: 1.08; text-wrap: balance; }
     .summary-section h2 { max-width: 900px; font-size: 56px; line-height: 1.06; }
     .summary-section .lead { max-width: 760px; font-size: 25px; line-height: 1.4; font-weight: 500; }
     .summary-section.hero { background: var(--neutral-2); }
@@ -534,7 +534,7 @@
     .dialog-close:hover { background: var(--neutral-80); }
     .detail-view { padding: 40px; }
     .detail-view.hero { min-height: 0; }
-    .detail-view h1 { font-size: 48px; }
+    .detail-view h1 { font-size: clamp(30px, 4vw, 40px); line-height: 1.08; text-wrap: balance; }
     .detail-view h2 { font-size: 38px; }
     .detail-view .lead { font-size: 22px; line-height: 1.4; }
     .detail-view .body { font-size: 17px; line-height: 1.6; }
@@ -543,7 +543,7 @@
     .detail-view .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     @media (max-width: 920px) {
       .summary-section { padding: 108px 24px 64px; }
-      .summary-section h1 { font-size: 52px; }
+      .summary-section h1 { font-size: 44px; }
       .summary-section h2 { font-size: 42px; }
       .summary-section .lead { font-size: 22px; }
       .summary-points { gap: 20px; }
@@ -553,7 +553,7 @@
       .detail-view .grid-4 { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
-      .summary-section h1 { font-size: 40px; }
+      .summary-section h1 { font-size: 32px; }
       .summary-section h2 { font-size: 34px; }
       .summary-section .lead { font-size: 20px; }
       .summary-points { grid-template-columns: 1fr; gap: 20px; margin: 28px 0; }
@@ -590,7 +590,7 @@
   <section class="hero" id="start">
     <div class="wrap">
       <p class="eyebrow">Personlig affärsplan · Erik Andersson</p>
-      <h1>Jag skapar riktning och förutsättningar för att välja, utveckla och skala AI-arbetsflöden med tydligt ägarskap och ekonomisk kontroll.</h1>
+      <h1>Jag skapar riktning och förutsättningar för att välja, utveckla och skala AI-agenter</h1>
       <div class="hero-outcome"><strong>Min långsiktiga ambition:</strong> AI som en integrerad del av hur Svenska Spel når sina affärs- och verksamhetsmål.</div>
       <p class="lead">Jag vill utveckla AI Enablement från att möjliggöra AI-användning till att bygga en organisation som systematiskt skapar, mäter och skalar affärsvärde med AI.</p>
       <p class="body">Min egen förflyttning handlar om att gå från att själv driva mycket av accelerationen och riktningen till att utveckla ett ledarskap där fler kan ta ansvar, fatta kloka beslut och omsätta AI i affärsvärde.</p>
@@ -785,7 +785,7 @@
     const summaries = [
       {
         id: "start", label: "Ambition", eyebrow: "Personlig affärsplan · Erik Andersson",
-        heading: "Jag skapar riktning och förutsättningar för att välja, utveckla och skala AI-arbetsflöden med tydligt ägarskap och ekonomisk kontroll.",
+        heading: "Jag skapar riktning och förutsättningar för att välja, utveckla och skala AI-agenter",
         lead: "AI ska vara en naturlig del av hur Svenska Spel når sina affärs- och verksamhetsmål.",
         outcome: "Min förflyttning: gå från att själv driva mycket av accelerationen och riktningen till att utveckla ett ledarskap där fler kan ta ansvar, fatta kloka beslut och omsätta AI i affärsvärde."
       },
